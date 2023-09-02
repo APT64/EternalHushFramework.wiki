@@ -3,7 +3,7 @@ EternalHushFramework provides a modular ClingySpider implant to infect and contr
 
 ![](https://i.ibb.co/TbCrKyQ/configure.png)
 
-At the end, you will receive a ready-to-use implant.
+As a result, you will have an implant that is ready to work.
 
 (Note: RSA keypair can be generated manually using ```keygen <path_to_save>``` command, which will generate and save private.key and public.key).
 
