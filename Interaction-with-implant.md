@@ -10,6 +10,6 @@ As a result, you will have an implant that is ready to work.
 ## Connection to implant
 To connect to an implant and make modules execute in its context you can do this in two ways. 
 ### Method 1
-You can open a connection using the console command ```clsp_connect <host> <port> <path_to_private_key>```. This command will open a new connection to the implant, perform a basic authentication process, and export this connection as a global connection for this console. This means that now all modules that want to access the implant must use this configured connection.
+You can open a connection using the console command ```cs_connect -host <host> -port <port> -key <name_of_keypair>```. This command will open a new connection to the implant, perform a basic authentication process, and export this connection as a global connection for this console. This means that now all modules that want to access the implant must use this configured connection. If you want to reconnect automatically, add the following flags: ```-relock -restart```.
 ### Method 2
-You can use the ```ClingySpider``` tab for the same effect. The ClingySpider tab provides a graphical interface to run the ```clsp_connect``` command.
+You can use the ```ClingySpider``` tab for the same effect. The ClingySpider tab provides a graphical interface to run the ```cs_connect``` command.
